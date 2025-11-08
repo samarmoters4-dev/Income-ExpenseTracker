@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Income & Expense Tracker",
+  "description": "A comprehensive income and expense tracking application with dual roles for Owners and Users. It allows for transaction management, detailed reporting, and data export in PDF and Excel formats.",
+  "requestFramePermissions": []
+}
